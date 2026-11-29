@@ -1,0 +1,222 @@
+{
+  "status": "proposed copy; confirm capabilities before publishing",
+  "brand": {
+    "name": "AstraLoom Solutions",
+    "domain": "solutions.astraloom.pro",
+    "tagline": "Expert teams. Exceptional work. Global delivery."
+  },
+  "home": {
+    "headline": "We build. We create. We engineer.",
+    "description": "Expert teams delivering technology, creative production and engineering solutions for ambitious businesses.",
+    "primaryCTA": "Start a Project",
+    "secondaryCTA": "Explore Our Work"
+  },
+  "divisions": [
+    {
+      "name": "Technology",
+      "title": "Technology & Software",
+      "summary": "Digital products and infrastructure.",
+      "image": "technology.svg"
+    },
+    {
+      "name": "Creative",
+      "title": "Creative & Digital Production",
+      "summary": "Visual experiences and digital content.",
+      "image": "creative.svg"
+    },
+    {
+      "name": "Engineering",
+      "title": "Engineering & Design",
+      "summary": "Technical design and engineering support.",
+      "image": "engineering.svg"
+    }
+  ],
+  "services": [
+    {
+      "slug": "web-mobile",
+      "division": "Technology",
+      "name": "Web & Mobile Development",
+      "summary": "Build digital products that are intuitive, reliable and ready to scale.",
+      "capabilities": [
+        "Web applications",
+        "Mobile apps",
+        "API integration",
+        "Product modernization"
+      ],
+      "deliverables": [
+        "Source code",
+        "Tested application",
+        "Deployment documentation"
+      ],
+      "published": false
+    },
+    {
+      "slug": "cloud-devops",
+      "division": "Technology",
+      "name": "Cloud & DevOps",
+      "summary": "Create reliable infrastructure and streamlined software delivery.",
+      "capabilities": [
+        "Cloud architecture",
+        "CI/CD",
+        "Infrastructure as code",
+        "Monitoring"
+      ],
+      "deliverables": [
+        "Infrastructure definitions",
+        "Deployment pipelines",
+        "Operational runbooks"
+      ],
+      "published": false
+    },
+    {
+      "slug": "artificial-intelligence",
+      "division": "Technology",
+      "name": "AI & Intelligent Automation",
+      "summary": "Turn repetitive workflows and complex information into useful digital capabilities.",
+      "capabilities": [
+        "AI integration",
+        "Knowledge retrieval",
+        "Workflow automation",
+        "Evaluation"
+      ],
+      "deliverables": [
+        "Integrated workflows",
+        "Evaluation plan",
+        "Technical documentation"
+      ],
+      "published": false
+    },
+    {
+      "slug": "3d-modeling",
+      "division": "Creative",
+      "name": "3D Modeling & Rendering",
+      "summary": "Translate products, concepts and environments into detailed digital visuals.",
+      "capabilities": [
+        "Product modeling",
+        "Texturing",
+        "Lighting",
+        "Rendering"
+      ],
+      "deliverables": [
+        "Approved models",
+        "Textures",
+        "Final renders"
+      ],
+      "published": false
+    },
+    {
+      "slug": "motion-design",
+      "division": "Creative",
+      "name": "3D Motion Design",
+      "summary": "Communicate complex ideas through purposeful motion and visual storytelling.",
+      "capabilities": [
+        "Motion graphics",
+        "Product animation",
+        "Visual effects",
+        "Storyboarding"
+      ],
+      "deliverables": [
+        "Storyboard",
+        "Rendered sequences",
+        "Agreed source files"
+      ],
+      "published": false
+    },
+    {
+      "slug": "cgi-advertising",
+      "division": "Creative",
+      "name": "CGI & Product Advertising",
+      "summary": "Create distinctive product visuals for campaigns and digital channels.",
+      "capabilities": [
+        "Concept development",
+        "CGI production",
+        "Compositing",
+        "Campaign formats"
+      ],
+      "deliverables": [
+        "Creative direction",
+        "Master video",
+        "Channel-specific exports"
+      ],
+      "published": false
+    },
+    {
+      "slug": "animation",
+      "division": "Creative",
+      "name": "Animation & Cartoon Development",
+      "summary": "Develop characters and animated stories for brands and audiences.",
+      "capabilities": [
+        "Character design",
+        "Storyboarding",
+        "2D/3D animation",
+        "Editing"
+      ],
+      "deliverables": [
+        "Character sheets",
+        "Storyboard",
+        "Final animation"
+      ],
+      "published": false
+    },
+    {
+      "slug": "civil-engineering",
+      "division": "Engineering",
+      "name": "Civil Engineering & Design Support",
+      "summary": "Support engineering workflows with coordinated technical models and documentation.",
+      "capabilities": [
+        "CAD drafting",
+        "BIM modeling",
+        "Visualization",
+        "Technical documentation"
+      ],
+      "deliverables": [
+        "Agreed drawings",
+        "Models",
+        "Documentation package"
+      ],
+      "published": false
+    }
+  ],
+  "projects": [],
+  "experts": [],
+  "process": [
+    {
+      "title": "Discovery",
+      "description": "Clarify goals, constraints and project scope."
+    },
+    {
+      "title": "Planning",
+      "description": "Agree milestones, team and acceptance criteria."
+    },
+    {
+      "title": "Production",
+      "description": "Deliver in reviewable iterations with regular updates."
+    },
+    {
+      "title": "Delivery",
+      "description": "Validate deliverables and hand over agreed documentation."
+    }
+  ],
+  "engagementModels": [
+    {
+      "title": "Fixed-Scope Projects",
+      "description": "Defined deliverables, milestones and acceptance criteria."
+    },
+    {
+      "title": "Dedicated Experts",
+      "description": "Specialized support integrated into your team."
+    },
+    {
+      "title": "Dedicated Teams",
+      "description": "A coordinated team for ongoing delivery."
+    },
+    {
+      "title": "White-Label Partnership",
+      "description": "Delivery support under agreed agency arrangements."
+    },
+    {
+      "title": "Long-Term Partnership",
+      "description": "Continuous improvements and ongoing support."
+    }
+  ]
+}
