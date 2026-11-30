@@ -16,16 +16,18 @@ function usePrefersReducedMotion() {
 
 export function CoverMedia({ image, imageAlt = '', video, controls = false }) {
   const reduce = usePrefersReducedMotion()
-  if (video && !reduce) {
+  if (video) {
+    const play = !reduce
     return (
       <video
         src={video}
         poster={image || undefined}
         muted
-        loop
+        loop={play}
         playsInline
-        autoPlay
-        controls={controls}
+        autoPlay={play}
+        controls={controls || !play}
+        preload="metadata"
         aria-label={imageAlt || undefined}
       />
     )
@@ -36,7 +38,7 @@ export function CoverMedia({ image, imageAlt = '', video, controls = false }) {
 
 export function usePageTitle(title) {
   useEffect(() => {
-    document.title = title ? `${title} · ${site.name}` : `${site.name} · Software Development Agency`
+    document.title = title ? `${title} · ${site.name}` : `${site.name} · Expertise Without Boundaries`
   }, [title])
 }
 

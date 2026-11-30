@@ -7,7 +7,10 @@ import { caseStudies, categories, industries, studiesForCategory, studiesForOffe
 export function CaseCard({ study }) {
   return (
     <Link to={`/work/${study.slug}`} className="card card--link case-card">
-      <div className="case-card__media" style={{ background: study.gradient }}>
+      <div
+        className={study.portrait ? 'case-card__media case-card__media--portrait' : 'case-card__media'}
+        style={{ background: study.gradient }}
+      >
         <CoverMedia image={study.image} video={study.video} />
         <span className="tag tag--overlay">{study.label}</span>
       </div>
@@ -52,11 +55,11 @@ export default function Work() {
           activeOffering
             ? activeOffering.offering.title
             : filter === 'technology'
-              ? 'Real products, shipped and running'
+              ? 'Software & Technology'
               : filter === 'creative'
-                ? 'Creative work'
+                ? 'Digital Arts & Media'
                 : filter === 'engineering'
-                  ? 'Engineering work'
+                  ? 'Civil & Technical Design'
                   : 'Selected work'
         }
         lead={
@@ -67,8 +70,8 @@ export default function Work() {
               : filter === 'engineering'
                 ? 'Drawings, models, and visualization. Not a licensed engineering sign-off.'
                 : filter === 'technology'
-                  ? 'Software, apps, and platforms we have designed and shipped.'
-                  : 'Technology, creative, and engineering work.'
+                  ? 'Sites, apps, and platforms we have designed and shipped.'
+                  : 'Software and technology, digital arts and media, and civil and technical design.'
         }
       >
         <div className="chips filter-row" role="group" aria-label="Filter by category">

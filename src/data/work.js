@@ -1,6 +1,8 @@
 // Case studies. Each entry gets its own page at /work/<slug>.
 // Images live in public/images/work/. Content carried over from the previous site.
 
+import { engineeringPartnerStudies } from './engineeringWork'
+
 // Creative and engineering projects. Cover images live on the service cards.
 // These files are different pictures, used only on the work pages.
 const portfolioStudies = [
@@ -248,12 +250,130 @@ const portfolioStudies = [
 
 export const categories = [
   { id: 'all', label: 'All' },
-  { id: 'technology', label: 'Technology' },
-  { id: 'creative', label: 'Creative' },
-  { id: 'engineering', label: 'Engineering' },
+  { id: 'technology', label: 'Software & Technology' },
+  { id: 'creative', label: 'Digital Arts & Media' },
+  { id: 'engineering', label: 'Civil & Technical Design' },
 ]
 
-export const caseStudies = [
+const videoStudies = [
+  {
+    slug: 'phone-commercial',
+    category: 'creative',
+    offerings: ['video-production'],
+    label: 'Mobile ad',
+    imageAlt: 'A phone commercial with a driver and a field of handsets',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/e0a5bfb9ee02f83ee4ff331c318f63a4.mp4',
+    gradient: 'linear-gradient(135deg, #1a140c, #8a6238)',
+    title: 'Phone commercial',
+    summary: 'A widescreen phone ad: a driver, a street of handsets, and a hero shot of the product.',
+    problem: 'The spot needed a phone to read as the product in a moving film, not as a pack shot cut in at the end.',
+    built: 'We cut a commercial that opens on the driver, drops under the car onto a field of phones, and lands on the handset held up to camera.',
+    result: 'A 25-second ad that can run as a mobile or social cut of a phone launch.',
+  },
+  {
+    slug: 'city-phone-ad',
+    category: 'creative',
+    offerings: ['video-production'],
+    label: 'Mobile ad',
+    imageAlt: 'A vertical phone ad of a commuter in the city',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/d1f35e5196a9866f13cbe7ff3c51f0b0.mp4',
+    gradient: 'linear-gradient(135deg, #1c2430, #6a8498)',
+    title: 'City phone ad',
+    summary: 'A vertical phone ad of a commuter crossing the city and showing the handset.',
+    problem: 'The placement needed a vertical film that holds a full figure and still ends on the phone.',
+    built: 'We cut a street sequence in 9:16, following the commuter through the crossing and finishing on the handset raised to camera.',
+    result: 'A 20-second vertical ad ready for a phone feed.',
+  },
+  {
+    slug: 'watch-commercial',
+    category: 'creative',
+    offerings: ['cgi-advertising'],
+    label: 'Watch ad',
+    imageAlt: 'A product film of a steel wristwatch',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/a14b8c4a66f5b9156caa469abdb68c55.mp4',
+    gradient: 'linear-gradient(135deg, #1a2438, #3a6a9a)',
+    title: 'Watch commercial',
+    summary: 'A product film of a steel wristwatch, dial, bracelet, and date window.',
+    problem: 'The watch needed to be seen as an object in motion: the dial, the steel bracelet, and the light on the crystal, not a flat pack shot.',
+    built: 'We staged the watch and moved the camera across the dial so the bracelet, the date, and the steel all read in one short film.',
+    result: 'A 15-second product ad for a watch launch or a product page.',
+  },
+  {
+    slug: 'character-turnaround',
+    category: 'creative',
+    offerings: ['character'],
+    label: 'Character',
+    portrait: true,
+    imageAlt: 'A full-body character model turning on a black background',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/a182e464746329c187fe57307682252b.mp4',
+    gradient: 'linear-gradient(135deg, #141418, #3a3a42)',
+    title: 'Character turnaround',
+    summary: 'A 360° turn of a full-body character model on a black stage.',
+    problem: 'The design had to be checked from every side: hair, clothes, boots, and the gear at the hip, without a second pose.',
+    built: 'We rendered a continuous turn so the character rotates once in frame, full length, on a clean background.',
+    result: 'A 10-second turnaround that shows the model all the way around.',
+  },
+  {
+    slug: 'character-statue-turnaround',
+    category: 'creative',
+    offerings: ['character'],
+    label: 'Character',
+    portrait: true,
+    imageAlt: 'A character statue turning on a stone base',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/767f6ee0c1ba704d97556cf858146758.mp4',
+    gradient: 'linear-gradient(135deg, #1a1418, #6a3040)',
+    title: 'Character statue turnaround',
+    summary: 'A 360° turn of a character statue on a ruined stone base.',
+    problem: 'The statue and the base had to be reviewed together. A still from the front hid the stonework, the vines, and the pose from behind.',
+    built: 'We rendered a full rotation of the figure on the column so the costume, the weapon, and the base all come around once.',
+    result: 'A 10-second turnaround of the statue and its plinth.',
+  },
+  {
+    slug: 'ball-draw-simulation',
+    category: 'creative',
+    offerings: ['3d-motion'],
+    label: 'Simulation',
+    imageAlt: 'A glass ball-draw machine in a lit studio',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/0997a22595de21cd28ca898351e64dce.mp4',
+    gradient: 'linear-gradient(135deg, #12082a, #3a2ad0)',
+    title: 'Ball draw simulation',
+    summary: 'A machine simulation of a numbered ball rising inside a glass chamber.',
+    problem: 'The draw had to be shown as a working machine: the chamber, the arm, and the ball, not a diagram.',
+    built: 'We built the chamber, the draw arm, and the ball, then animated the draw on a lit stage.',
+    result: 'A simulation of the draw that can play as a product or broadcast insert.',
+  },
+  {
+    slug: 'machine-simulation',
+    category: 'creative',
+    offerings: ['3d-motion'],
+    label: 'Simulation',
+    imageAlt: 'An industrial machine turning on a dark stage',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/10482e8b7e176fff032ef564c93cda9e.mp4',
+    gradient: 'linear-gradient(135deg, #061018, #1a6a48)',
+    title: 'Machine simulation',
+    summary: 'A product simulation of an industrial machine on a dark stage.',
+    problem: 'The machine needed to be understood as a whole object before anyone stood next to it. A photo of a part could not show the bed, the head, and the frame together.',
+    built: 'We modeled the machine and turned it on a lit floor so the full length of the bed and the head can be seen in one shot.',
+    result: 'A short simulation used to present the machine.',
+  },
+  {
+    slug: 'golden-dragon',
+    category: 'creative',
+    offerings: ['3d-motion'],
+    label: 'Motion',
+    portrait: true,
+    imageAlt: 'A gold dragon against a moon and clouds',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/80a10a3e21ff2384caf9f3e67276913c.mp4',
+    gradient: 'linear-gradient(135deg, #1a1408, #c4a24a)',
+    title: 'Golden dragon',
+    summary: 'A vertical motion piece of a gold dragon against a moon and clouds.',
+    problem: 'The piece needed a single figure that holds a tall frame, with the dragon, the moon, and the clouds reading at once.',
+    built: 'We built the dragon and the cloud field and animated the shot as a vertical motion frame.',
+    result: 'A 10-second motion piece for a title, a poster, or a social cut.',
+  },
+]
+
+const webStudies = [
   {
     slug: 'minami-ai',
     category: 'technology',
@@ -435,8 +555,29 @@ export const caseStudies = [
     teamSize: 2,
     liveUrl: 'https://haxmediapartners.com/',
   },
-  ...portfolioStudies,
 ]
+
+const threeDStudies = [
+  ...videoStudies,
+  ...portfolioStudies.filter((study) => study.category === 'creative'),
+]
+
+const civilStudies = [
+  ...engineeringPartnerStudies,
+  ...portfolioStudies.filter((study) => study.category === 'engineering'),
+]
+
+function alternate(first, second) {
+  const mixed = []
+  const count = Math.max(first.length, second.length)
+  for (let i = 0; i < count; i += 1) {
+    if (first[i]) mixed.push(first[i])
+    if (second[i]) mixed.push(second[i])
+  }
+  return mixed
+}
+
+export const caseStudies = [...alternate(webStudies, threeDStudies), ...civilStudies]
 
 export function studiesForCategory(categoryId) {
   return caseStudies.filter((study) => study.category === categoryId)
@@ -447,5 +588,6 @@ export function studiesForOffering(offeringId) {
 }
 
 export const industries = [
+  'Architecture', 'Civil & site work', 'Residential', 'Commercial',
   'Fintech', 'Healthcare', 'E-commerce & retail', 'Education', 'Logistics', 'Startups & SaaS',
 ]

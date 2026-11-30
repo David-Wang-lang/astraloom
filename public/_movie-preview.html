@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>movie preview</title>
+<style>
+  body { margin: 0; background: #111; color: #fff; font: 14px sans-serif; }
+  video { width: min(100%, 960px); max-height: 70vh; background: #000; display: block; }
+</style>
+<video id="v" controls muted playsinline></video>
+<p id="meta"></p>
+<script>
+  const params = new URLSearchParams(location.search)
+  const src = params.get('src')
+  const t = Number(params.get('t') || 1.5)
+  const v = document.getElementById('v')
+  v.src = src
+  v.addEventListener('loadeddata', () => {
+    v.currentTime = t
+    document.getElementById('meta').textContent = `${v.videoWidth}x${v.videoHeight} ${v.duration.toFixed(1)}s`
+  })
+</script>

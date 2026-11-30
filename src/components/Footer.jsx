@@ -38,7 +38,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <Logo showTagline={false} />
-            <p>Building secure, scalable, and impactful digital solutions for the future.</p>
+            <p>Software and technology, digital arts and media, and civil and technical design.</p>
             {site.socials.length > 0 && (
               <div className="footer-social">
                 {site.socials.map((s) => (

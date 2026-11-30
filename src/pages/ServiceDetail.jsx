@@ -98,14 +98,18 @@ function RelatedWork({ offeringId }) {
     <div className="related-work">
       <p className="case-card__client">{examples ? 'Related examples' : 'Related projects'}</p>
       <div className="related-work__row">
-        {related.map((study) => (
+        {related.slice(0, 8).map((study) => (
           <Link
             key={study.slug}
             to={`/work/${study.slug}`}
             className="related-work__thumb"
             aria-label={study.title}
           >
-            <img src={study.image} alt="" />
+            {study.image ? (
+              <img src={study.image} alt="" />
+            ) : (
+              <video src={study.video} muted playsInline preload="metadata" />
+            )}
           </Link>
         ))}
       </div>

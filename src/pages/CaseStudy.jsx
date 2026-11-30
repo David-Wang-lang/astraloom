@@ -39,7 +39,14 @@ export default function CaseStudy() {
 
       <section className="section section--flush-top">
         <div className="container">
-          <div className={study.video ? 'case-banner case-banner--video' : 'case-banner'} style={{ background: study.gradient }}>
+          <div
+            className={
+              study.video
+                ? `case-banner case-banner--video${study.portrait ? ' case-banner--portrait' : ''}`
+                : 'case-banner'
+            }
+            style={{ background: study.gradient }}
+          >
             <CoverMedia
               image={study.image}
               imageAlt={study.imageAlt || `${study.title} project`}

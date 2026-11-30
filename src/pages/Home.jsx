@@ -6,7 +6,7 @@ import { homeServiceIds, services } from '../data/services'
 
 const explore = [
   { title: 'How we work', text: 'Four clear stages from discovery to launch, with regular demos.', to: '/process', link: 'See the process' },
-  { title: 'Our work', text: 'Selected projects, filtered by technology, creative, and engineering.', to: '/work', link: 'View case studies' },
+  { title: 'Our work', text: 'Selected projects across web, mobile, 3D, and civil.', to: '/work', link: 'View case studies' },
   { title: 'Meet the team', text: 'The engineers, designers, and strategists behind AstraLoom.', to: '/about', link: 'About us' },
   { title: 'Join us', text: 'Remote roles for developers who want to grow with real client work.', to: '/join', link: 'See open roles', highlight: true },
 ]
@@ -20,13 +20,12 @@ export default function Home() {
       <section className="hero">
         <HeroBackdrop />
         <div className="container">
-          <p className="eyebrow">Software development agency · Metro Manila</p>
+          <p className="eyebrow">Expertise without boundaries · Metro Manila</p>
           <h1 className="h1">
             Transforming Ideas into <span className="text-gradient">Digital Reality</span>
           </h1>
           <p className="lead">
-            AstraLoom is a full-cycle IT development agency building scalable, secure, and high-performance
-            digital solutions that drive business growth.
+            AstraLoom builds web and mobile products, 3D, and civil and architecture work.
           </p>
           <div className="btn-row">
             <Link to="/contact" className="btn btn--primary btn--lg">
@@ -36,14 +35,14 @@ export default function Home() {
               View Portfolio
             </Link>
           </div>
-          <p className="hero__meta">Web apps · Mobile apps · AI solutions · Cloud &amp; DevOps</p>
+          <p className="hero__meta">Software &amp; technology · Digital arts &amp; media · Civil &amp; technical design</p>
         </div>
       </section>
 
       <section className="section section--alt">
         <div className="container">
           <SectionHead
-            eyebrow="What we do"
+            eyebrow="Our capabilities"
             title="Three disciplines. One reliable partner."
             action={
               <Link to="/services" className="link-arrow">
@@ -61,7 +60,7 @@ export default function Home() {
                   <h3>{title}</h3>
                   <p>{summary}</p>
                   <span className="link-arrow card__foot">
-                    See the services <ArrowRight size={16} />
+                    Explore services <ArrowRight size={16} />
                   </span>
                 </div>
               </Link>

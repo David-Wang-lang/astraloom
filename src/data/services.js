@@ -3,8 +3,8 @@
 export const services = [
   {
     id: 'technology',
-    title: 'Technology',
-    summary: 'Software, AI & cloud',
+    title: 'Software & Technology',
+    summary: 'Web, mobile & AI',
     description: 'Product engineering across the web, mobile, custom systems, AI, and the infrastructure that runs them.',
     image: '/images/disciplines/technology.jpg',
     imageAlt: 'A developer writing software at a desk',
@@ -69,8 +69,8 @@ export const services = [
   },
   {
     id: 'creative',
-    title: 'Creative',
-    summary: '3D, motion & animation',
+    title: 'Digital Arts & Media',
+    summary: 'Modeling, motion & animation',
     description: '3D modeling, motion design, and animation, with product renders, characters, and video around them.',
     image: '/images/disciplines/creative.jpg',
     imageAlt: 'An abstract metallic 3D form',
@@ -128,7 +128,7 @@ export const services = [
   },
   {
     id: 'engineering',
-    title: 'Engineering',
+    title: 'Civil & Technical Design',
     summary: 'Civil, CAD & BIM',
     description:
       'Architectural design support: drawings, models, and visualization, through our team or disclosed partners. Not a licensed engineering sign-off or regulated approval service.',
@@ -139,8 +139,8 @@ export const services = [
         id: 'civil',
         title: 'Civil Engineering Services',
         summary: 'Drafting and coordination support for civil scopes, through our team or a disclosed partner.',
-        image: '/images/offerings/civil.png',
-        imageAlt: 'A bridge design with drawings and a hard hat in the foreground',
+        image: '/images/work/fh-harbor-substation.jpg',
+        imageAlt: 'The Harbor Substation, a civil project developed with Forever House Design',
       },
       {
         id: 'cad-drafting',
@@ -160,8 +160,8 @@ export const services = [
         id: 'architectural-visualization',
         title: 'Architectural Visualization',
         summary: 'Still images of a design, so a space can be reviewed before it is built.',
-        image: '/images/offerings/architectural-visualization.jpg',
-        imageAlt: 'A dusk render of a modern house with a pool',
+        image: '/images/work/studio-reception.jpg',
+        imageAlt: 'A 3D interior of a design studio reception',
       },
       {
         id: 'structural',

@@ -4,7 +4,7 @@
 export const site = {
   name: 'AstraLoom',
   legalName: 'AstraLoom Innovations',
-  tagline: 'Software development agency',
+  tagline: 'Expertise without boundaries',
   email: 'hello@astraloom.pro',
 
   phone: '+63 970 882 0393',

@@ -11,7 +11,7 @@ export default function About() {
       <PageHero
         eyebrow="About us"
         title="Built in the Philippines, working with teams worldwide"
-        lead="AstraLoom is a software development company in Metro Manila. We build web applications, backend systems, API integrations, and AI solutions for clients who want a dependable engineering partner."
+        lead="AstraLoom is in Metro Manila. We build web and mobile products, 3D, and civil and architecture work for clients who want a dependable partner."
       >
         <div className="grid grid--4 hero-cards">
           {values.map((v) => (
