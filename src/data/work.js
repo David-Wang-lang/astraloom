@@ -371,6 +371,90 @@ const videoStudies = [
     built: 'We built the dragon and the cloud field and animated the shot as a vertical motion frame.',
     result: 'A 10-second motion piece for a title, a poster, or a social cut.',
   },
+  {
+    slug: 'character-environment-reel',
+    category: 'creative',
+    offerings: ['character', '3d-modeling', 'animation'],
+    label: 'Showreel',
+    imageAlt: 'A helmet sculpt, an armored figure, and a ruined city from a 3D reel',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/3753245141173bdf304280da114fc610.mp4',
+    gradient: 'linear-gradient(135deg, #141418, #4a4a52)',
+    title: 'Character and environment reel',
+    summary: 'A reel of character sculpts, a rigged figure, armored warriors, animation, and a ruined city.',
+    problem: 'The work had to be shown as a process, not one still. The sculpt, the rig, the armor, and the set all needed to sit in the same film.',
+    built: 'We cut from a helmet sculpt through a rigged character and armored figures, then into animation and a city environment.',
+    result: 'A three-minute reel of modeling, rigging, animation, and environment work.',
+  },
+  {
+    slug: 'rain-phone-ad',
+    category: 'creative',
+    offerings: ['cgi-advertising', 'video-production'],
+    label: 'Mobile ad',
+    imageAlt: 'A phone held up in the rain beside its product box',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/62af3f31e590314f49953513ecba6d10.mp4',
+    gradient: 'linear-gradient(135deg, #101828, #3a2868)',
+    title: 'Rain phone ad',
+    summary: 'A short CGI phone ad: a night city, a commuter in the rain, and a hero shot of the handset.',
+    problem: 'The phone needed to read as the product inside a moving city film, then land as a clear pack shot.',
+    built: 'We opened on the city, followed the commuter from the car into the rain, and cut to the handset and its box before she holds it up to camera.',
+    result: 'A 25-second ad that can run as a phone launch film.',
+  },
+  {
+    slug: 'environment-vfx-reel',
+    category: 'creative',
+    offerings: ['3d-motion', 'animation'],
+    label: 'VFX',
+    imageAlt: 'A spacecraft over a burning landscape and a ruined street',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/84be6d08de90d0a0cb07116d64530e90.mp4',
+    gradient: 'linear-gradient(135deg, #0c1218, #8a3a18)',
+    title: 'Environment and effects reel',
+    summary: 'A motion reel of spacecraft, a burning landscape, a ruined street, and an underwater pass.',
+    problem: 'The environments had to be judged in motion. Fire, weather, water, and a craft moving through them do not read from a still.',
+    built: 'We cut from a craft over burning ground, through a street at dusk, across open water, and down into an underwater pass.',
+    result: 'A minute-and-a-half reel of environment and effects shots.',
+  },
+  {
+    slug: 'interior-design-reel',
+    category: 'creative',
+    offerings: ['3d-modeling', 'product-visualization'],
+    label: 'Interior',
+    imageAlt: 'A cafe interior with a violin-shaped cabinet and glass on a marble table',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/9a0e287abe2ffaa99f110fd7f8355221.mp4',
+    gradient: 'linear-gradient(135deg, #1c2830, #3d6a62)',
+    title: 'Interior design reel',
+    summary: 'A reel of object models and interiors: a clock, a piano, a violin, a cafe, and a lit cave set.',
+    problem: 'The rooms and the objects in them needed to be seen together, with materials that still hold when the camera moves.',
+    built: 'We cut from close shots of a clock, a piano, and a violin into a cafe interior, then into a cave environment.',
+    result: 'A two-minute reel of interior and object modeling.',
+  },
+  {
+    slug: 'product-design-reel',
+    category: 'creative',
+    offerings: ['product-visualization', '3d-modeling'],
+    label: 'Product',
+    imageAlt: 'A sculpted sneaker and a phone model on a dark stage',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/baabd3d28c925444fda321a68f5656e6.mp4',
+    gradient: 'linear-gradient(135deg, #1a1408, #c4a24a)',
+    title: 'Product design reel',
+    summary: 'A product reel of a sneaker, from sculpt to render, plus a phone and a furnished room.',
+    problem: 'The products needed to be shown as models in progress and as finished objects, in one film.',
+    built: 'We cut the sneaker from the sculpt through the render, then moved to a phone model and a furnished bedroom.',
+    result: 'A minute-and-a-half reel of product and environment modeling.',
+  },
+  {
+    slug: 'night-city-action',
+    category: 'creative',
+    offerings: ['animation', 'character'],
+    label: 'Animation',
+    imageAlt: 'A character in a neon street and a fight on a rainy rooftop',
+    video: 'https://dgiqirkojswbj8lv.public.blob.vercel-storage.com/0a51e1ff667692e20d0d61f3e6d3f333.mp4',
+    gradient: 'linear-gradient(135deg, #12081c, #3a2060)',
+    title: 'Night city action',
+    summary: 'A CGI action sequence: a night drive, a street fight, a rooftop, and a chase through the rain.',
+    problem: 'The sequence needed characters who still read in a wide city shot and hold up in a close fight.',
+    built: 'We animated the drive, the street fight, a rooftop standoff, and the rain sequence so the same characters carry the film.',
+    result: 'A three-minute action sequence that can play as a short or a showreel cut.',
+  },
 ]
 
 const webStudies = [
@@ -578,6 +662,20 @@ function alternate(first, second) {
 }
 
 export const caseStudies = [...alternate(webStudies, threeDStudies), ...civilStudies]
+
+// Shown on the landing page, ahead of the service lists. Order is the display order.
+const homeFeaturedSlugs = [
+  'environment-vfx-reel',
+  'night-city-action',
+  'rain-phone-ad',
+  'character-environment-reel',
+  'watch-commercial',
+  'interior-design-reel',
+]
+
+export const homeFeatured = homeFeaturedSlugs
+  .map((slug) => caseStudies.find((study) => study.slug === slug))
+  .filter(Boolean)
 
 export function studiesForCategory(categoryId) {
   return caseStudies.filter((study) => study.category === categoryId)

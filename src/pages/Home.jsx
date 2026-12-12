@@ -1,8 +1,10 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { SectionHead, usePageTitle } from '../components/ui'
+import { CoverMedia, SectionHead, usePageTitle } from '../components/ui'
 import HeroBackdrop from '../components/HeroBackdrop'
 import { homeServiceIds, services } from '../data/services'
+import { homeFeatured } from '../data/work'
 
 const explore = [
   { title: 'How we work', text: 'Four clear stages from discovery to launch, with regular demos.', to: '/process', link: 'See the process' },
@@ -14,6 +16,8 @@ const explore = [
 export default function Home() {
   usePageTitle()
   const highlighted = homeServiceIds.map((id) => services.find((s) => s.id === id))
+  const [activeSlug, setActiveSlug] = useState(homeFeatured[0]?.slug)
+  const active = homeFeatured.find((study) => study.slug === activeSlug) || homeFeatured[0]
 
   return (
     <>
@@ -36,6 +40,36 @@ export default function Home() {
             </Link>
           </div>
           <p className="hero__meta">Software &amp; technology · Digital arts &amp; media · Civil &amp; technical design</p>
+          {active && (
+            <div className="hero-stage">
+              <Link className="hero-stage__frame" to={`/work/${active.slug}`} aria-label={active.title}>
+                <CoverMedia key={active.slug} video={active.video} imageAlt={active.imageAlt} />
+              </Link>
+              <div className="hero-stage__bar">
+                <div>
+                  <p className="hero-stage__label">{active.label}</p>
+                  <p className="hero-stage__title">{active.title}</p>
+                </div>
+                <Link to={`/work/${active.slug}`} className="link-arrow">
+                  Read case study <ArrowRight size={14} />
+                </Link>
+              </div>
+              <div className="hero-stage__reel" role="group" aria-label="Films">
+                {homeFeatured.map((study) => (
+                  <button
+                    key={study.slug}
+                    type="button"
+                    className={study.slug === active.slug ? 'is-active' : undefined}
+                    aria-pressed={study.slug === active.slug}
+                    onClick={() => setActiveSlug(study.slug)}
+                  >
+                    <CoverMedia video={study.video} />
+                    <span>{study.title}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
