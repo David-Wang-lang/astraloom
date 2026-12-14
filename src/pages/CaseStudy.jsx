@@ -72,7 +72,7 @@ export default function CaseStudy() {
                 ))}
               </ul>
             )}
-            {study.liveUrl && (
+            {study.category === 'technology' && study.liveUrl && (
               <a className="link-arrow case-meta__live" href={study.liveUrl} target="_blank" rel="noreferrer">
                 View live <ArrowUpRight size={14} />
               </a>

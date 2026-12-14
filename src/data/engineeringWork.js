@@ -72,7 +72,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/the-jayden/',
   },
   {
     slug: 'westleigh-farm',
@@ -88,7 +87,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/westleigh-farm/',
   },
   {
     slug: 'kasper-modern',
@@ -104,7 +102,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/kasper-modern/',
   },
   {
     slug: 'rolling-hills-covenant-church',
@@ -120,7 +117,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/rolling-hills-covenant-church/',
   },
   {
     slug: 'harbor-substation',
@@ -136,7 +132,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/harbor-substation/',
   },
   {
     slug: 'belleview-inn',
@@ -152,7 +147,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/belleview-inn/',
   },
   {
     slug: '17-west-master-plan',
@@ -168,7 +162,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/17-west-master-plan/',
   },
   {
     slug: 'park37-interiors',
@@ -184,7 +177,6 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/park37-interiors/',
   },
   {
     slug: 'aspen-state-college-interiors',
@@ -200,6 +192,5 @@ export const engineeringPartnerStudies = [
     problem: 'The project needed a view the team could review together, not only drawings.',
     built: 'We took part in the design development for this Forever House Design project.',
     result: 'A project view from that work. This is design support, not a licensed engineering sign-off.',
-    liveUrl: 'https://foreverhousedesign.com/project/aspen-state-college-interiors/',
   },
 ]
